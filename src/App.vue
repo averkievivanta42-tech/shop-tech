@@ -12,6 +12,8 @@ import EmptyState from './components/EmptyState.vue'
 import Toast from './components/Toast.vue'
 import logoUrl from './megatrend_logo.svg'
 
+const API_BASE_URL = (import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api').replace(/\/$/, '')
+
 const products = ref([])
 const isLoading = ref(true)
 const loadError = ref(null)
@@ -187,52 +189,25 @@ function syncRouteFromHash() {
   }
 }
 
-function loadUserReviews() {
-  try {
-    const raw = localStorage.getItem('megatrend_product_reviews')
-    return raw ? JSON.parse(raw) : {}
-  } catch (e) {
-    return {}
-  }
-}
-
-function saveUserReviews(map) {
-  try {
-    localStorage.setItem('megatrend_product_reviews', JSON.stringify(map))
-  } catch (e) {}
-}
-
-function recalculateProductRating(product) {
-  const list = Array.isArray(product.reviews) ? product.reviews : []
-  product.reviewsCount = list.length
-  if (list.length > 0) {
-    const avg = list.reduce((sum, r) => sum + Number(r.rating || 5), 0) / list.length
-    product.rating = Number(avg.toFixed(1))
-  }
-}
-
 async function fetchProducts() {
   isLoading.value = true
   loadError.value = null
   try {
-    const response = await fetch(import.meta.env.BASE_URL + 'products.json')
+    const response = await fetch(`${API_BASE_URL}/products.php`)
     if (!response.ok) {
-      throw new Error('Помилка завантаження каталогу')
+      throw new Error(`Помилка завантаження каталогу (HTTP ${response.status})`)
     }
     const loaded = await response.json()
-    const savedReviewsMap = loadUserReviews()
-    loaded.forEach((p) => {
-      const customList = savedReviewsMap[p.id]
-      if (Array.isArray(customList) && customList.length > 0) {
-        const baseReviews = Array.isArray(p.reviews) ? p.reviews : []
-        p.reviews = [...customList, ...baseReviews]
-        recalculateProductRating(p)
-      }
-    })
+    if (!Array.isArray(loaded)) {
+      throw new Error('Бекенд повернув некоректний формат каталогу')
+    }
     products.value = loaded
     syncPriceBoundsToCategory(selectedCategory.value)
   } catch (err) {
-    loadError.value = err.message || 'Не вдалося завантажити товари'
+    loadError.value =
+      err.message && err.message.startsWith('Помилка')
+        ? err.message
+        : `Не вдалося підключитися до PHP-бекенду (${API_BASE_URL}/products.php). Переконайтеся, що сервер запущено.`
   } finally {
     isLoading.value = false
   }
@@ -608,43 +583,55 @@ function openCheckout() {
   isCheckoutOpen.value = true
 }
 
-function handleOrderPlaced(orderData) {
+async function handleOrderPlaced(orderData) {
   cart.value = []
   appliedPromo.value = ''
   promoError.value = ''
   showToast(`Замовлення №${orderData.orderNumber} оформлено`)
+
+  try {
+    await fetch(`${API_BASE_URL}/orders.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(orderData)
+    })
+  } catch (e) {
+    // Замовлення вже підтверджено на клієнті
+  }
 }
 
-function addProductReview({ productId, author, rating, text }) {
+async function addProductReview({ productId, author, rating, text }) {
   const target = products.value.find((p) => p.id === productId)
   if (!target) return
 
-  const now = new Date()
-  const day = String(now.getDate()).padStart(2, '0')
-  const month = String(now.getMonth() + 1).padStart(2, '0')
-  const year = now.getFullYear()
-  const dateStr = `${day}.${month}.${year}`
+  try {
+    const response = await fetch(`${API_BASE_URL}/reviews.php`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        productId,
+        author,
+        rating: Number(rating),
+        text: text || ''
+      })
+    })
 
-  const newReview = {
-    id: 'user-' + Date.now(),
-    author,
-    rating: Number(rating),
-    date: dateStr,
-    text: text || ''
+    if (!response.ok) {
+      throw new Error('Помилка збереження відгуку на сервері')
+    }
+
+    const data = await response.json()
+    if (!Array.isArray(target.reviews)) {
+      target.reviews = []
+    }
+    target.reviews.unshift(data.review)
+    target.rating = data.rating
+    target.reviewsCount = data.reviewsCount
+
+    showToast('Дякуємо! Ваш відгук збережено в базі даних')
+  } catch (err) {
+    showToast('Не вдалося зберегти відгук на сервері', 'error')
   }
-
-  if (!Array.isArray(target.reviews)) {
-    target.reviews = []
-  }
-  target.reviews.unshift(newReview)
-  recalculateProductRating(target)
-
-  const savedMap = loadUserReviews()
-  const existingCustom = Array.isArray(savedMap[productId]) ? savedMap[productId] : []
-  savedMap[productId] = [newReview, ...existingCustom]
-  saveUserReviews(savedMap)
-
-  showToast('Дякуємо! Ваш відгук успішно додано')
 }
 
 function resetFilters() {
