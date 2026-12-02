@@ -2,13 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * Скрипт наповнення бази даних SQLite (backend/database/catalog.sqlite)
- * початковими даними каталогу товарів та відгуків.
- *
- * Запуск: php backend/database/seed.php
- */
-
 require_once dirname(__DIR__) . DIRECTORY_SEPARATOR . 'config' . DIRECTORY_SEPARATOR . 'database.php';
 
 $jsonSourcePath = dirname(__DIR__, 2) . DIRECTORY_SEPARATOR . 'public' . DIRECTORY_SEPARATOR . 'products.json';
@@ -32,7 +25,6 @@ try {
 
     $pdo->beginTransaction();
 
-    // Очищуємо таблиці товарів та відгуків перед повторним заповненням
     $pdo->exec('DELETE FROM reviews;');
     $pdo->exec('DELETE FROM products;');
     $pdo->exec("DELETE FROM sqlite_sequence WHERE name IN ('reviews');");

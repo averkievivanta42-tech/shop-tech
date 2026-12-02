@@ -2,16 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * REST API каталогу товарів:
- *   GET /api/products.php                — отримати весь каталог товарів у JSON
- *   GET /api/products.php?id=1           — отримати один товар за ID
- *   GET /api/products.php?category=...   — фільтр за категорією
- *   GET /api/products.php?brand=...      — фільтр за брендом
- *   GET /api/products.php?inStock=1      — тільки товари в наявності
- *   GET /api/products.php?search=...     — пошук за назвою, брендом, артикулом або описом
- */
-
 require_once dirname(__DIR__) . DIRECTORY_SEPARATOR . 'config' . DIRECTORY_SEPARATOR . 'database.php';
 
 sendApiHeaders();
@@ -20,18 +10,12 @@ if (($_SERVER['REQUEST_METHOD'] ?? 'GET') !== 'GET') {
     sendJsonResponse(['error' => 'Дозволено лише метод GET'], 405);
 }
 
-/**
- * Приводить число до int, якщо воно ціле, або до float.
- */
 function formatNumber(mixed $value): int|float
 {
     $floatVal = (float) $value;
     return floor($floatVal) === $floatVal ? (int) $floatVal : $floatVal;
 }
 
-/**
- * Перетворює рядок з таблиці products + його відгуки у формат JSON для фронтенду.
- */
 function formatProductRow(array $row, array $reviews): array
 {
     $images = json_decode($row['images_json'] ?? '[]', true);
@@ -64,7 +48,6 @@ try {
     $pdo = getDbConnection();
     initializeDatabaseSchema($pdo);
 
-    // Якщо передано ?id=... — повертаємо конкретний товар
     if (isset($_GET['id']) && $_GET['id'] !== '') {
         $productId = (int) $_GET['id'];
         $stmt = $pdo->prepare('SELECT * FROM products WHERE id = :id LIMIT 1');
@@ -98,7 +81,6 @@ try {
         sendJsonResponse(formatProductRow($row, $reviews));
     }
 
-    // Побудова SQL-фільтрів для списку товарів
     $conditions = [];
     $params = [];
 
@@ -126,7 +108,6 @@ try {
     $stmt->execute($params);
     $rows = $stmt->fetchAll();
 
-    // Регістронезалежний пошук (з підтримкою кирилиці)
     if (!empty($_GET['search'])) {
         $query = trim((string) $_GET['search']);
         $rows = array_values(array_filter($rows, static function (array $row) use ($query): bool {
@@ -141,7 +122,6 @@ try {
         }));
     }
 
-    // Завантажуємо всі відгуки одним запитом та групуємо за product_id
     $reviewsByProduct = [];
     $revStmt = $pdo->query('SELECT id, product_id, author, rating, date, text FROM reviews ORDER BY id DESC');
     foreach ($revStmt->fetchAll() as $rev) {

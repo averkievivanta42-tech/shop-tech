@@ -2,11 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * Головна точка входу PHP-бекенду МегаТренд.
- * Показує статус API та кількість товарів у базі даних SQLite.
- */
-
 require_once __DIR__ . DIRECTORY_SEPARATOR . 'config' . DIRECTORY_SEPARATOR . 'database.php';
 
 sendApiHeaders();

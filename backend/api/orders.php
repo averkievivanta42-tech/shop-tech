@@ -2,12 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * REST API замовлень:
- *   GET  /api/orders.php — отримати список оформлених замовлень з SQLite
- *   POST /api/orders.php — зберегти нове замовлення в SQLite
- */
-
 require_once dirname(__DIR__) . DIRECTORY_SEPARATOR . 'config' . DIRECTORY_SEPARATOR . 'database.php';
 
 sendApiHeaders();

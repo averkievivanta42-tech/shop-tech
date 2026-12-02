@@ -2,11 +2,6 @@
 
 declare(strict_types=1);
 
-/**
- * REST API відгуків:
- *   POST /api/reviews.php — додати відгук до товару в SQLite та перерахувати його рейтинг
- */
-
 require_once dirname(__DIR__) . DIRECTORY_SEPARATOR . 'config' . DIRECTORY_SEPARATOR . 'database.php';
 
 sendApiHeaders();
@@ -59,7 +54,6 @@ try {
 
     $newReviewId = (int) $pdo->lastInsertId();
 
-    // Перераховуємо середній рейтинг та кількість відгуків товару
     $statsStmt = $pdo->prepare('
         SELECT COUNT(*) AS cnt, AVG(rating) AS avg_rating
         FROM reviews

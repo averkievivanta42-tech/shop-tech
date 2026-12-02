@@ -595,9 +595,7 @@ async function handleOrderPlaced(orderData) {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(orderData)
     })
-  } catch (e) {
-    // Замовлення вже підтверджено на клієнті
-  }
+  } catch (e) {}
 }
 
 async function addProductReview({ productId, author, rating, text }) {
