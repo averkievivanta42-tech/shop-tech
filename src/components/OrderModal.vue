@@ -1,5 +1,5 @@
 <script setup>
-import { ref, reactive, watch, onUnmounted } from 'vue'
+import { ref, reactive } from 'vue'
 
 const props = defineProps({
   isOpen: {
@@ -17,6 +17,14 @@ const props = defineProps({
   discountAmount: {
     type: Number,
     default: 0
+  },
+  appliedPromo: {
+    type: String,
+    default: ''
+  },
+  apiBaseUrl: {
+    type: String,
+    default: 'http://127.0.0.1:8000/api'
   }
 })
 
@@ -42,6 +50,7 @@ const errors = reactive({
 })
 
 const isSubmitting = ref(false)
+const submitError = ref('')
 const orderSuccess = ref(false)
 const orderNumber = ref('')
 const submittedTotal = ref(0)
@@ -127,27 +136,60 @@ function validateAll() {
   return a && b && c && d && e
 }
 
-function handleSubmit() {
+async function handleSubmit() {
+  submitError.value = ''
   if (!validateAll()) return
 
   isSubmitting.value = true
 
-  setTimeout(() => {
-    isSubmitting.value = false
-    orderNumber.value = 'MT-' + Math.floor(10000 + Math.random() * 90000)
-    submittedTotal.value = props.finalTotal
+  try {
+    const response = await fetch(`${props.apiBaseUrl}/orders`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        customer: { ...form },
+        items: props.items.map((item) => ({
+          id: item.id,
+          quantity: item.quantity
+        })),
+        promoCode: props.appliedPromo || ''
+      })
+    })
+
+    const data = await response.json().catch(() => null)
+
+    if (response.status === 422 && data && data.errors) {
+      if (data.errors.customer) errors.fullName = data.errors.customer
+      if (data.errors.phone) errors.phone = data.errors.phone
+      if (data.errors.email) errors.email = data.errors.email
+      if (data.errors.items) submitError.value = data.errors.items
+      return
+    }
+
+    if (!response.ok || !data) {
+      throw new Error((data && data.error) || `Помилка сервера (HTTP ${response.status})`)
+    }
+
+    orderNumber.value = data.orderNumber
+    submittedTotal.value = data.total
     orderSuccess.value = true
 
     emit('orderSubmitted', {
-      orderNumber: orderNumber.value,
+      id: data.id,
+      orderNumber: data.orderNumber,
       customer: { ...form },
       items: [...props.items],
-      finalTotal: props.finalTotal
+      finalTotal: data.total
     })
-  }, 500)
+  } catch (err) {
+    submitError.value = err.message || 'Не вдалося оформити замовлення. Перевірте, що PHP-сервер запущено.'
+  } finally {
+    isSubmitting.value = false
+  }
 }
 
 function handleClose() {
+  submitError.value = ''
   if (orderSuccess.value) {
     orderSuccess.value = false
     submittedTotal.value = 0
@@ -277,6 +319,8 @@ function handleClose() {
               <span>Сума до сплати:</span>
               <strong>{{ formatCurrency(finalTotal) }}</strong>
             </div>
+
+            <p v-if="submitError" class="err-msg">{{ submitError }}</p>
 
             <button type="submit" class="submit-btn" :disabled="isSubmitting">
               {{ isSubmitting ? 'Обробка...' : 'Підтвердити замовлення' }}

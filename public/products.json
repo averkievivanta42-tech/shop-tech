@@ -7,13 +7,13 @@
     "category": "Ноутбуки",
     "price": 43999,
     "oldPrice": 47999,
-    "image": "https://i.moyo.ua/img/products/7376/99_600.jpg",
+    "image": "images/products/p01-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7376/99_600.jpg",
-      "https://i.moyo.ua/img/gallery/7376/99/3471528_main.jpg",
-      "https://i.moyo.ua/img/gallery/7376/99/3471527_main.jpg",
-      "https://i.moyo.ua/img/gallery/7376/99/3471532_main.jpg",
-      "https://i.moyo.ua/img/gallery/7376/99/3471531_main.jpg"
+      "images/products/p01-1.jpg",
+      "images/products/p01-2.jpg",
+      "images/products/p01-3.jpg",
+      "images/products/p01-4.jpg",
+      "images/products/p01-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -67,13 +67,13 @@
     "category": "Ноутбуки",
     "price": 62499,
     "oldPrice": null,
-    "image": "https://i.moyo.ua/img/products/7514/73_600.jpg",
+    "image": "images/products/p02-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7514/73_600.jpg",
-      "https://i.moyo.ua/img/gallery/7514/73/4489750_main.jpg",
-      "https://i.moyo.ua/img/gallery/7514/73/3569148_main.jpg",
-      "https://i.moyo.ua/img/gallery/7514/73/3569149_main.jpg",
-      "https://i.moyo.ua/img/gallery/7514/73/3569150_main.jpg"
+      "images/products/p02-1.jpg",
+      "images/products/p02-2.jpg",
+      "images/products/p02-3.jpg",
+      "images/products/p02-4.jpg",
+      "images/products/p02-5.jpg"
     ],
     "badge": "Новинка",
     "inStock": true,
@@ -132,13 +132,13 @@
     "category": "Ноутбуки",
     "price": 31999,
     "oldPrice": 34500,
-    "image": "https://i.moyo.ua/img/products/8687/11_600.jpg",
+    "image": "images/products/p03-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8687/11_600.jpg",
-      "https://i.moyo.ua/img/gallery/8687/11/4377215_main.jpg",
-      "https://i.moyo.ua/img/gallery/8687/11/4377220_main.jpg",
-      "https://i.moyo.ua/img/gallery/8687/11/4377221_main.jpg",
-      "https://i.moyo.ua/img/gallery/8687/11/4377223_main.jpg"
+      "images/products/p03-1.jpg",
+      "images/products/p03-2.jpg",
+      "images/products/p03-3.jpg",
+      "images/products/p03-4.jpg",
+      "images/products/p03-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -202,13 +202,13 @@
     "category": "Ноутбуки",
     "price": 72999,
     "oldPrice": 76999,
-    "image": "https://i.moyo.ua/img/products/7377/22_600.jpg",
+    "image": "images/products/p04-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7377/22_600.jpg",
-      "https://i.moyo.ua/img/gallery/7377/22/3470337_main.jpg",
-      "https://i.moyo.ua/img/gallery/7377/22/3470342_main.jpg",
-      "https://i.moyo.ua/img/gallery/7377/22/3470339_main.jpg",
-      "https://i.moyo.ua/img/gallery/7377/22/3470341_main.jpg"
+      "images/products/p04-1.jpg",
+      "images/products/p04-2.jpg",
+      "images/products/p04-3.jpg",
+      "images/products/p04-4.jpg",
+      "images/products/p04-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -277,13 +277,13 @@
     "category": "Ноутбуки",
     "price": 38499,
     "oldPrice": 41999,
-    "image": "https://i.moyo.ua/img/products/8224/26_600.jpg",
+    "image": "images/products/p05-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8224/26_600.jpg",
-      "https://i.moyo.ua/img/gallery/8224/26/3863644_main.jpg",
-      "https://i.moyo.ua/img/gallery/8224/26/3863643_main.jpg",
-      "https://i.moyo.ua/img/gallery/8224/26/3863641_main.jpg",
-      "https://i.moyo.ua/img/gallery/8224/26/3863640_main.jpg"
+      "images/products/p05-1.jpg",
+      "images/products/p05-2.jpg",
+      "images/products/p05-3.jpg",
+      "images/products/p05-4.jpg",
+      "images/products/p05-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -357,13 +357,13 @@
     "category": "Ноутбуки",
     "price": 26999,
     "oldPrice": null,
-    "image": "https://i.moyo.ua/img/products/5434/39_600.jpg",
+    "image": "images/products/p06-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5434/39_600.jpg",
-      "https://i.moyo.ua/img/gallery/5434/39/1641898_main.jpg",
-      "https://i.moyo.ua/img/gallery/5434/39/1641897_main.jpg",
-      "https://i.moyo.ua/img/gallery/5434/39/1641893_main.jpg",
-      "https://i.moyo.ua/img/gallery/5434/39/1641895_main.jpg"
+      "images/products/p06-1.jpg",
+      "images/products/p06-2.jpg",
+      "images/products/p06-3.jpg",
+      "images/products/p06-4.jpg",
+      "images/products/p06-5.jpg"
     ],
     "badge": null,
     "inStock": true,
@@ -413,13 +413,13 @@
     "category": "Смартфони",
     "price": 41999,
     "oldPrice": 44999,
-    "image": "https://i.moyo.ua/img/products/6504/73_600.jpg",
+    "image": "images/products/p07-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/6504/73_600.jpg",
-      "https://i.moyo.ua/img/gallery/6504/73/2960606_main.jpg",
-      "https://i.moyo.ua/img/gallery/6504/73/2960603_main.jpg",
-      "https://i.moyo.ua/img/gallery/6504/73/2960605_main.jpg",
-      "https://i.moyo.ua/img/gallery/6504/73/2960609_main.jpg"
+      "images/products/p07-1.jpg",
+      "images/products/p07-2.jpg",
+      "images/products/p07-3.jpg",
+      "images/products/p07-4.jpg",
+      "images/products/p07-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -476,13 +476,13 @@
     "category": "Смартфони",
     "price": 51999,
     "oldPrice": null,
-    "image": "https://i.moyo.ua/img/products/7506/2_600.jpg",
+    "image": "images/products/p08-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7506/2_600.jpg",
-      "https://i.moyo.ua/img/gallery/7506/2/3531458_main.jpg",
-      "https://i.moyo.ua/img/gallery/7506/2/3531459_main.jpg",
-      "https://i.moyo.ua/img/gallery/7506/2/3531462_main.jpg",
-      "https://i.moyo.ua/img/gallery/7506/2/3531464_main.jpg"
+      "images/products/p08-1.jpg",
+      "images/products/p08-2.jpg",
+      "images/products/p08-3.jpg",
+      "images/products/p08-4.jpg",
+      "images/products/p08-5.jpg"
     ],
     "badge": "Новинка",
     "inStock": true,
@@ -544,13 +544,13 @@
     "category": "Смартфони",
     "price": 33999,
     "oldPrice": 36499,
-    "image": "https://touch.com.ua/upload/iblock/7c9/9yrj0xy9twh35ou2wfcyec8kq5gx7b3b.jpg",
+    "image": "images/products/p09-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/7c9/9yrj0xy9twh35ou2wfcyec8kq5gx7b3b.jpg",
-      "https://touch.com.ua/upload/iblock/0fc/aiy01qmzsru6l1xy9a568gwe303r961j.jpg",
-      "https://touch.com.ua/upload/iblock/caa/qytyff2r7gn8rq7w7xb7edk9pv4k73ue.jpg",
-      "https://touch.com.ua/upload/iblock/d0a/85xbqkrrwn6hly6po53fbwcs1jieknnu.jpg",
-      "https://touch.com.ua/upload/iblock/e0f/zz1p8asy7k2i36cba2og1wjr9xcz5lq0.jpg"
+      "images/products/p09-1.jpg",
+      "images/products/p09-2.jpg",
+      "images/products/p09-3.jpg",
+      "images/products/p09-4.jpg",
+      "images/products/p09-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -618,13 +618,13 @@
     "category": "Смартфони",
     "price": 55999,
     "oldPrice": 59999,
-    "image": "https://touch.com.ua/upload/iblock/cd0/4thfqsyru93migp1etxw51f13azkzaa4.jpg",
+    "image": "images/products/p10-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/cd0/4thfqsyru93migp1etxw51f13azkzaa4.jpg",
-      "https://touch.com.ua/upload/iblock/f41/cs1ou24i0tv711rrkhyr160ne4rr4slf.jpg",
-      "https://touch.com.ua/upload/iblock/70c/gt1tc8mgo6ut6wc8p3k39r739pnob7g9.jpg",
-      "https://touch.com.ua/upload/iblock/2cb/17sgia8bwzqbc6syigkhps96tn80rjua.jpg",
-      "https://touch.com.ua/upload/iblock/20b/jv0kkyefebe9g4s34jvy8ipux4t2da1k.jpg"
+      "images/products/p10-1.jpg",
+      "images/products/p10-2.jpg",
+      "images/products/p10-3.jpg",
+      "images/products/p10-4.jpg",
+      "images/products/p10-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -696,13 +696,13 @@
     "category": "Смартфони",
     "price": 24999,
     "oldPrice": 27499,
-    "image": "https://touch.com.ua/upload/iblock/407/v39mcd320yg4ad31lz5077pi0676v1ve.jpg",
+    "image": "images/products/p11-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/407/v39mcd320yg4ad31lz5077pi0676v1ve.jpg",
-      "https://touch.com.ua/upload/iblock/faa/t6ak3lof0izpn9uzdclcvf5imbjnyj8a.jpg",
-      "https://touch.com.ua/upload/iblock/f5d/m5w0wfbfyzovypxkqdsjgtvnluifh33m.jpg",
-      "https://touch.com.ua/upload/iblock/75d/8vlzzslfi40bfqa22zyu4jdnq8usi3cs.jpg",
-      "https://touch.com.ua/upload/iblock/e0f/j7036a59ialky6bpe13y2ormdozorcnd.jpg"
+      "images/products/p11-1.jpg",
+      "images/products/p11-2.jpg",
+      "images/products/p11-3.jpg",
+      "images/products/p11-4.jpg",
+      "images/products/p11-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -751,13 +751,13 @@
     "category": "Смартфони",
     "price": 34999,
     "oldPrice": 37999,
-    "image": "https://i.moyo.ua/img/products/7826/45_600.jpg",
+    "image": "images/products/p12-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7826/45_600.jpg",
-      "https://i.moyo.ua/img/gallery/7826/45/3732574_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/45/3732577_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/45/3732576_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/45/3732578_main.jpg"
+      "images/products/p12-1.jpg",
+      "images/products/p12-2.jpg",
+      "images/products/p12-3.jpg",
+      "images/products/p12-4.jpg",
+      "images/products/p12-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -812,13 +812,13 @@
     "category": "Смартфони",
     "price": 22999,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/399/topvj566r4mgpt3wnvyyjseohkygnlf1.jpg",
+    "image": "images/products/p13-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/399/topvj566r4mgpt3wnvyyjseohkygnlf1.jpg",
-      "https://touch.com.ua/upload/iblock/882/gs9kaeupwu2wzuy0eyalg1350vhnfpvf.jpg",
-      "https://touch.com.ua/upload/iblock/47f/v0by94u8rhtwwlpb5g1817l6xkh1mi3s.jpg",
-      "https://touch.com.ua/upload/iblock/cc6/9lso3kjzxdj8jlh9bwmnhj6wtl6j06mn.jpg",
-      "https://touch.com.ua/upload/iblock/852/6gn0ssesm4wphziujwa4dnlwpygx2i03.jpg"
+      "images/products/p13-1.jpg",
+      "images/products/p13-2.jpg",
+      "images/products/p13-3.jpg",
+      "images/products/p13-4.jpg",
+      "images/products/p13-5.jpg"
     ],
     "badge": "Новинка",
     "inStock": true,
@@ -878,13 +878,13 @@
     "category": "Аудіо",
     "price": 13499,
     "oldPrice": 14999,
-    "image": "https://i.moyo.ua/img/products/5252/56_600.jpg",
+    "image": "images/products/p14-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5252/56_600.jpg",
-      "https://i.moyo.ua/img/gallery/5252/56/1638214_main.jpg",
-      "https://i.moyo.ua/img/gallery/5252/56/1638218_main.jpg",
-      "https://i.moyo.ua/img/gallery/5252/56/1638211_main.jpg",
-      "https://i.moyo.ua/img/gallery/5252/56/1638216_main.jpg"
+      "images/products/p14-1.jpg",
+      "images/products/p14-2.jpg",
+      "images/products/p14-3.jpg",
+      "images/products/p14-4.jpg",
+      "images/products/p14-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -947,13 +947,13 @@
     "category": "Аудіо",
     "price": 9999,
     "oldPrice": 10999,
-    "image": "https://i.moyo.ua/img/products/6746/59_600.jpg",
+    "image": "images/products/p15-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/6746/59_600.jpg",
-      "https://i.moyo.ua/img/gallery/6746/59/3141615_main.jpg",
-      "https://i.moyo.ua/img/gallery/6746/59/3141617_main.jpg",
-      "https://i.moyo.ua/img/gallery/6746/59/3141614_main.jpg",
-      "https://i.moyo.ua/img/gallery/6746/59/3141616_main.jpg"
+      "images/products/p15-1.jpg",
+      "images/products/p15-2.jpg",
+      "images/products/p15-3.jpg",
+      "images/products/p15-4.jpg",
+      "images/products/p15-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1022,12 +1022,12 @@
     "category": "Аудіо",
     "price": 6499,
     "oldPrice": 6999,
-    "image": "https://touch.com.ua/upload/iblock/110/e6phlt5f3tok5en5cmg8b8pdv4o4t8fa.jpg",
+    "image": "images/products/p16-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/110/e6phlt5f3tok5en5cmg8b8pdv4o4t8fa.jpg",
-      "https://touch.com.ua/upload/iblock/235/rs45zatytwwryu8n3lbo7s1fczk4wdkd.jpg",
-      "https://touch.com.ua/upload/iblock/2b7/t552p6ogyacua2ax5nyoey5fn94ipci6.jpg",
-      "https://touch.com.ua/upload/iblock/b35/25i4hvc4r9sym8w90dtn3osqznk9phml.jpg"
+      "images/products/p16-1.jpg",
+      "images/products/p16-2.jpg",
+      "images/products/p16-3.jpg",
+      "images/products/p16-4.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -1073,13 +1073,13 @@
     "category": "Аудіо",
     "price": 3799,
     "oldPrice": 4299,
-    "image": "https://i.moyo.ua/img/products/5771/53_600.jpg",
+    "image": "images/products/p17-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5771/53_600.jpg",
-      "https://i.moyo.ua/img/gallery/5771/53/2009998_main.jpg",
-      "https://i.moyo.ua/img/gallery/5771/53/2009997_main.jpg",
-      "https://i.moyo.ua/img/gallery/5771/53/2009995_main.jpg",
-      "https://i.moyo.ua/img/gallery/5771/53/2009996_main.jpg"
+      "images/products/p17-1.jpg",
+      "images/products/p17-2.jpg",
+      "images/products/p17-3.jpg",
+      "images/products/p17-4.jpg",
+      "images/products/p17-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -1128,13 +1128,13 @@
     "category": "Аудіо",
     "price": 12999,
     "oldPrice": 14499,
-    "image": "https://touch.com.ua/upload/iblock/ead/xiaz69dhs4f66ryt3l2l8xo4osuonhp7.jpg",
+    "image": "images/products/p18-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/ead/xiaz69dhs4f66ryt3l2l8xo4osuonhp7.jpg",
-      "https://touch.com.ua/upload/iblock/44l/44ley7yvuaes3augq707vuhymhdpecgl.jpg",
-      "https://touch.com.ua/upload/iblock/vj1/vj1p1erem06dhqwxquf7nhnrb6u0im70.jpg",
-      "https://touch.com.ua/upload/iblock/rix/rix5l1mkwpfgqg6bf5x7f59ym4hxould.jpg",
-      "https://touch.com.ua/upload/iblock/f1t/f1tgg1c9de6tb3xwkn7v1koxcg03v2ig.jpg"
+      "images/products/p18-1.jpg",
+      "images/products/p18-2.jpg",
+      "images/products/p18-3.jpg",
+      "images/products/p18-4.jpg",
+      "images/products/p18-5.jpg"
     ],
     "badge": null,
     "inStock": true,
@@ -1190,13 +1190,13 @@
     "category": "Аудіо",
     "price": 5999,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/9e9/aiy6i22skx8qqnn6lpemln1s13y8y2a8.jpg",
+    "image": "images/products/p19-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/9e9/aiy6i22skx8qqnn6lpemln1s13y8y2a8.jpg",
-      "https://touch.com.ua/upload/iblock/54f/5aa581p763cuwkjyshfimx4lnus8l1yr.jpg",
-      "https://touch.com.ua/upload/iblock/331/mg590j3iop7z35zk7m5hd5hk172iz8oe.jpg",
-      "https://touch.com.ua/upload/iblock/c56/a0wv4lr40kt8mcbbrfkhv6moa434xnah.jpg",
-      "https://touch.com.ua/upload/iblock/1f8/kv1wjmvn2i1kqgjzucsh9e5z1sbdf0nt.jpg"
+      "images/products/p19-1.jpg",
+      "images/products/p19-2.jpg",
+      "images/products/p19-3.jpg",
+      "images/products/p19-4.jpg",
+      "images/products/p19-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1257,13 +1257,13 @@
     "category": "Смарт-годинники",
     "price": 17299,
     "oldPrice": 18499,
-    "image": "https://i.moyo.ua/img/products/7826/50_600.jpg",
+    "image": "images/products/p20-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7826/50_600.jpg",
-      "https://i.moyo.ua/img/gallery/7826/50/3733549_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/50/3733551_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/50/3733553_main.jpg",
-      "https://i.moyo.ua/img/gallery/7826/50/3733550_main.jpg"
+      "images/products/p20-1.jpg",
+      "images/products/p20-2.jpg",
+      "images/products/p20-3.jpg",
+      "images/products/p20-4.jpg",
+      "images/products/p20-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1333,11 +1333,11 @@
     "category": "Смарт-годинники",
     "price": 36999,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/dc5/h2xy1g4vpgsmbbdjliit7evzdigtr82z.jpg",
+    "image": "images/products/p21-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/dc5/h2xy1g4vpgsmbbdjliit7evzdigtr82z.jpg",
-      "https://touch.com.ua/upload/iblock/be0/c8k942752tfm7clhekk5bwa5kqrqypro.jpg",
-      "https://touch.com.ua/upload/iblock/ef4/9chvpssy3op1wa370izw5nbokfsrr4ac.jpg"
+      "images/products/p21-1.jpg",
+      "images/products/p21-2.jpg",
+      "images/products/p21-3.jpg"
     ],
     "badge": "Новинка",
     "inStock": true,
@@ -1380,13 +1380,13 @@
     "category": "Смарт-годинники",
     "price": 19800,
     "oldPrice": 21500,
-    "image": "https://i.moyo.ua/img/products/6899/92_600.jpg",
+    "image": "images/products/p22-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/6899/92_600.jpg",
-      "https://i.moyo.ua/img/gallery/6899/92/3484848_main.jpg",
-      "https://i.moyo.ua/img/gallery/6899/92/3491089_main.jpg",
-      "https://i.moyo.ua/img/gallery/6899/92/3484845_main.jpg",
-      "https://i.moyo.ua/img/gallery/6899/92/3484844_main.jpg"
+      "images/products/p22-1.jpg",
+      "images/products/p22-2.jpg",
+      "images/products/p22-3.jpg",
+      "images/products/p22-4.jpg",
+      "images/products/p22-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -1436,13 +1436,13 @@
     "category": "Смарт-годинники",
     "price": 10499,
     "oldPrice": 11999,
-    "image": "https://touch.com.ua/upload/iblock/9cf/n0cmuv4dk3hdgn4trjvgd0cpx86z9nnc.jpg",
+    "image": "images/products/p23-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/9cf/n0cmuv4dk3hdgn4trjvgd0cpx86z9nnc.jpg",
-      "https://touch.com.ua/upload/iblock/c6c/modoge4p093mvwvhk6m4al8khr1fjawk.jpg",
-      "https://touch.com.ua/upload/iblock/e86/4tw9kpnupp56ev3sz90erb6ani79e5wl.jpg",
-      "https://touch.com.ua/upload/iblock/c50/t87dcy3fzcrlf8bga8ft56zy3extglpc.jpg",
-      "https://touch.com.ua/upload/iblock/87f/grkiednj89bbnakci2ja5q5frppw28kz.jpg"
+      "images/products/p23-1.jpg",
+      "images/products/p23-2.jpg",
+      "images/products/p23-3.jpg",
+      "images/products/p23-4.jpg",
+      "images/products/p23-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -1499,13 +1499,13 @@
     "category": "Смарт-годинники",
     "price": 5499,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/15f/uk80qob7si36s80rdlg2oxj1uzu5s7bu.jpg",
+    "image": "images/products/p24-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/15f/uk80qob7si36s80rdlg2oxj1uzu5s7bu.jpg",
-      "https://touch.com.ua/upload/iblock/263/3c22akk7d00bwwhd5uwd9ssevujkxedz.jpg",
-      "https://touch.com.ua/upload/iblock/e78/effykh2nn1z2eervzyexechp55o9op49.jpg",
-      "https://touch.com.ua/upload/iblock/797/3kux0leqf6vra3ozjubg0kj7p8jf67c7.jpg",
-      "https://touch.com.ua/upload/iblock/7c8/epaklzcfq03mhv12ogr2cov02dg029bv.jpg"
+      "images/products/p24-1.jpg",
+      "images/products/p24-2.jpg",
+      "images/products/p24-3.jpg",
+      "images/products/p24-4.jpg",
+      "images/products/p24-5.jpg"
     ],
     "badge": null,
     "inStock": true,
@@ -1567,13 +1567,13 @@
     "category": "Планшети",
     "price": 27999,
     "oldPrice": 29999,
-    "image": "https://i.moyo.ua/img/products/7374/13_600.jpg",
+    "image": "images/products/p25-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7374/13_600.jpg",
-      "https://i.moyo.ua/img/gallery/7374/13/3466844_main.jpg",
-      "https://i.moyo.ua/img/gallery/7374/13/3466853_main.jpg",
-      "https://i.moyo.ua/img/gallery/7374/13/3466855_main.jpg",
-      "https://i.moyo.ua/img/gallery/7374/13/3466858_main.jpg"
+      "images/products/p25-1.jpg",
+      "images/products/p25-2.jpg",
+      "images/products/p25-3.jpg",
+      "images/products/p25-4.jpg",
+      "images/products/p25-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1646,13 +1646,13 @@
     "category": "Планшети",
     "price": 29499,
     "oldPrice": 32999,
-    "image": "https://i.moyo.ua/img/products/6643/17_600.jpg",
+    "image": "images/products/p26-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/6643/17_600.jpg",
-      "https://i.moyo.ua/img/gallery/6643/17/3134201_main.jpg",
-      "https://i.moyo.ua/img/gallery/6643/17/3134202_main.jpg",
-      "https://i.moyo.ua/img/gallery/6643/17/3134203_main.jpg",
-      "https://i.moyo.ua/img/gallery/6643/17/3134204_main.jpg"
+      "images/products/p26-1.jpg",
+      "images/products/p26-2.jpg",
+      "images/products/p26-3.jpg",
+      "images/products/p26-4.jpg",
+      "images/products/p26-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -1700,12 +1700,12 @@
     "category": "Планшети",
     "price": 15499,
     "oldPrice": 16999,
-    "image": "https://touch.com.ua/upload/iblock/9c4/jtyxf0wajeyfutgem0p9skb19eicysuy.jpg",
+    "image": "images/products/p27-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/9c4/jtyxf0wajeyfutgem0p9skb19eicysuy.jpg",
-      "https://touch.com.ua/upload/iblock/8d2/35uwobc8vfjza2zvms2o6dzbptd52ld7.jpg",
-      "https://touch.com.ua/upload/iblock/0ce/4lbx1akomhqemf10gumpvdy48q7y11f2.jpg",
-      "https://touch.com.ua/upload/iblock/132/umjkbdc8iuy2b0gzcou052pke4ibezws.jpg"
+      "images/products/p27-1.jpg",
+      "images/products/p27-2.jpg",
+      "images/products/p27-3.jpg",
+      "images/products/p27-4.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1758,13 +1758,13 @@
     "category": "Планшети",
     "price": 8999,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/d7c/vzau9y728g7f157dx8q218u87kcvno50.jpg",
+    "image": "images/products/p28-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/d7c/vzau9y728g7f157dx8q218u87kcvno50.jpg",
-      "https://touch.com.ua/upload/iblock/688/i5kfbbzmn5ttamymq0dn9tr385ms5w8e.jpg",
-      "https://touch.com.ua/upload/iblock/80f/hn9btufcouqj6mcckzq1lqvxgg4upcac.jpg",
-      "https://touch.com.ua/upload/iblock/254/sg1wljs71zcv7czy7kelg7hzrzoytp73.jpg",
-      "https://touch.com.ua/upload/iblock/b3b/bnicibkx4gqw21hfn2uhp8ru8mtpbq1a.jpg"
+      "images/products/p28-1.jpg",
+      "images/products/p28-2.jpg",
+      "images/products/p28-3.jpg",
+      "images/products/p28-4.jpg",
+      "images/products/p28-5.jpg"
     ],
     "badge": null,
     "inStock": true,
@@ -1823,13 +1823,13 @@
     "category": "Периферія",
     "price": 4599,
     "oldPrice": 4999,
-    "image": "https://i.moyo.ua/img/products/7862/79_600.jpg",
+    "image": "images/products/p29-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/7862/79_600.jpg",
-      "https://i.moyo.ua/img/gallery/7862/79/3769357_main.jpg",
-      "https://i.moyo.ua/img/gallery/7862/79/3769355_main.jpg",
-      "https://i.moyo.ua/img/gallery/7862/79/3769358_main.jpg",
-      "https://i.moyo.ua/img/gallery/7862/79/3769359_main.jpg"
+      "images/products/p29-1.jpg",
+      "images/products/p29-2.jpg",
+      "images/products/p29-3.jpg",
+      "images/products/p29-4.jpg",
+      "images/products/p29-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -1891,11 +1891,11 @@
     "category": "Периферія",
     "price": 4899,
     "oldPrice": null,
-    "image": "https://i.moyo.ua/img/products/8670/22_600.jpg",
+    "image": "images/products/p30-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8670/22_600.jpg",
-      "https://i.moyo.ua/img/gallery/8670/22/4241999_main.jpg",
-      "https://i.moyo.ua/img/gallery/8670/22/4242001_main.jpg"
+      "images/products/p30-1.jpg",
+      "images/products/p30-2.jpg",
+      "images/products/p30-3.jpg"
     ],
     "badge": "Новинка",
     "inStock": true,
@@ -1963,13 +1963,13 @@
     "category": "Периферія",
     "price": 5799,
     "oldPrice": 6499,
-    "image": "https://i.moyo.ua/img/products/5403/66_600.jpg",
+    "image": "images/products/p31-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5403/66_600.jpg",
-      "https://i.moyo.ua/img/gallery/5403/66/1597652_main.jpg",
-      "https://i.moyo.ua/img/gallery/5403/66/1597648_main.jpg",
-      "https://i.moyo.ua/img/gallery/5403/66/1597655_main.jpg",
-      "https://i.moyo.ua/img/gallery/5403/66/1597653_main.jpg"
+      "images/products/p31-1.jpg",
+      "images/products/p31-2.jpg",
+      "images/products/p31-3.jpg",
+      "images/products/p31-4.jpg",
+      "images/products/p31-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -2012,13 +2012,13 @@
     "category": "Периферія",
     "price": 3699,
     "oldPrice": 4199,
-    "image": "https://i.moyo.ua/img/products/5358/16_600.jpg",
+    "image": "images/products/p32-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5358/16_600.jpg",
-      "https://i.moyo.ua/img/gallery/5358/16/2826466_main.jpg",
-      "https://i.moyo.ua/img/gallery/5358/16/2826468_main.jpg",
-      "https://i.moyo.ua/img/gallery/5358/16/2826464_main.jpg",
-      "https://i.moyo.ua/img/gallery/5358/16/2826463_main.jpg"
+      "images/products/p32-1.jpg",
+      "images/products/p32-2.jpg",
+      "images/products/p32-3.jpg",
+      "images/products/p32-4.jpg",
+      "images/products/p32-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -2068,13 +2068,13 @@
     "category": "Монітори",
     "price": 8999,
     "oldPrice": 9999,
-    "image": "https://i.moyo.ua/img/products/6872/53_600.jpg",
+    "image": "images/products/p33-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/6872/53_600.jpg",
-      "https://i.moyo.ua/img/gallery/6872/53/3346258_main.jpg",
-      "https://i.moyo.ua/img/gallery/6872/53/3346259_main.jpg",
-      "https://i.moyo.ua/img/gallery/6872/53/3346260_main.jpg",
-      "https://i.moyo.ua/img/gallery/6872/53/3346261_main.jpg"
+      "images/products/p33-1.jpg",
+      "images/products/p33-2.jpg",
+      "images/products/p33-3.jpg",
+      "images/products/p33-4.jpg",
+      "images/products/p33-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -2133,13 +2133,13 @@
     "category": "Монітори",
     "price": 13499,
     "oldPrice": 14999,
-    "image": "https://i.moyo.ua/img/products/8827/79_600.jpg",
+    "image": "images/products/p34-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8827/79_600.jpg",
-      "https://i.moyo.ua/img/gallery/8827/79/4451092_main.jpg",
-      "https://i.moyo.ua/img/gallery/8827/79/4451093_main.jpg",
-      "https://i.moyo.ua/img/gallery/8827/79/4451094_main.jpg",
-      "https://i.moyo.ua/img/gallery/8827/79/4451097_main.jpg"
+      "images/products/p34-1.jpg",
+      "images/products/p34-2.jpg",
+      "images/products/p34-3.jpg",
+      "images/products/p34-4.jpg",
+      "images/products/p34-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -2202,13 +2202,13 @@
     "category": "Монітори",
     "price": 24999,
     "oldPrice": null,
-    "image": "https://i.moyo.ua/img/products/5698/1_600.jpg",
+    "image": "images/products/p35-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/5698/1_600.jpg",
-      "https://i.moyo.ua/img/gallery/5698/1/1844560_main.jpg",
-      "https://i.moyo.ua/img/gallery/5698/1/1844557_main.jpg",
-      "https://i.moyo.ua/img/gallery/5698/1/1844558_main.jpg",
-      "https://i.moyo.ua/img/gallery/5698/1/1844561_main.jpg"
+      "images/products/p35-1.jpg",
+      "images/products/p35-2.jpg",
+      "images/products/p35-3.jpg",
+      "images/products/p35-4.jpg",
+      "images/products/p35-5.jpg"
     ],
     "badge": null,
     "inStock": true,
@@ -2276,13 +2276,13 @@
     "category": "Аксесуари",
     "price": 1499,
     "oldPrice": 1799,
-    "image": "https://i.moyo.ua/img/products/8099/42_600.jpg",
+    "image": "images/products/p36-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8099/42_600.jpg",
-      "https://i.moyo.ua/img/gallery/8099/42/4447813_main.jpg",
-      "https://i.moyo.ua/img/gallery/8099/42/4447812_main.jpg",
-      "https://i.moyo.ua/img/gallery/8099/42/4447811_main.jpg",
-      "https://i.moyo.ua/img/gallery/8099/42/4447814_main.jpg"
+      "images/products/p36-1.jpg",
+      "images/products/p36-2.jpg",
+      "images/products/p36-3.jpg",
+      "images/products/p36-4.jpg",
+      "images/products/p36-5.jpg"
     ],
     "badge": "Хіт продажів",
     "inStock": true,
@@ -2324,13 +2324,13 @@
     "category": "Аксесуари",
     "price": 5499,
     "oldPrice": 6199,
-    "image": "https://i.moyo.ua/img/products/8395/41_600.jpg",
+    "image": "images/products/p37-1.jpg",
     "images": [
-      "https://i.moyo.ua/img/products/8395/41_600.jpg",
-      "https://i.moyo.ua/img/gallery/8395/41/4001388_main.jpg",
-      "https://i.moyo.ua/img/gallery/8395/41/4001390_main.jpg",
-      "https://i.moyo.ua/img/gallery/8395/41/4001391_main.jpg",
-      "https://i.moyo.ua/img/gallery/8395/41/4001389_main.jpg"
+      "images/products/p37-1.jpg",
+      "images/products/p37-2.jpg",
+      "images/products/p37-3.jpg",
+      "images/products/p37-4.jpg",
+      "images/products/p37-5.jpg"
     ],
     "badge": "Акція",
     "inStock": true,
@@ -2377,13 +2377,13 @@
     "category": "Аксесуари",
     "price": 4499,
     "oldPrice": null,
-    "image": "https://touch.com.ua/upload/iblock/f07/o7kwnoyxd6ud21ixfd7yqzgoxx8xig7f.jpg",
+    "image": "images/products/p38-1.jpg",
     "images": [
-      "https://touch.com.ua/upload/iblock/f07/o7kwnoyxd6ud21ixfd7yqzgoxx8xig7f.jpg",
-      "https://touch.com.ua/upload/iblock/a74/68ibocx5n5tcm4hmn8zvguqqe4vapcqc.jpg",
-      "https://touch.com.ua/upload/iblock/df3/l30ju430v0se35d8vaz7ag6r07gscnjw.jpg",
-      "https://touch.com.ua/upload/iblock/b34/l7nep9k8dfbhwzilsee90k7rq62614cz.jpg",
-      "https://touch.com.ua/upload/iblock/884/6313v0jcw0boxdxa93mjpu60hjoo5izf.jpg"
+      "images/products/p38-1.jpg",
+      "images/products/p38-2.jpg",
+      "images/products/p38-3.jpg",
+      "images/products/p38-4.jpg",
+      "images/products/p38-5.jpg"
     ],
     "badge": null,
     "inStock": true,

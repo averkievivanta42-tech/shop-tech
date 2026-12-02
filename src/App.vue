@@ -193,7 +193,7 @@ async function fetchProducts() {
   isLoading.value = true
   loadError.value = null
   try {
-    const response = await fetch(`${API_BASE_URL}/products.php`)
+    const response = await fetch(`${API_BASE_URL}/products`)
     if (!response.ok) {
       throw new Error(`Помилка завантаження каталогу (HTTP ${response.status})`)
     }
@@ -207,7 +207,7 @@ async function fetchProducts() {
     loadError.value =
       err.message && err.message.startsWith('Помилка')
         ? err.message
-        : `Не вдалося підключитися до PHP-бекенду (${API_BASE_URL}/products.php). Переконайтеся, що сервер запущено.`
+        : `Не вдалося підключитися до PHP-бекенду (${API_BASE_URL}/products). Переконайтеся, що сервер запущено.`
   } finally {
     isLoading.value = false
   }
@@ -583,19 +583,11 @@ function openCheckout() {
   isCheckoutOpen.value = true
 }
 
-async function handleOrderPlaced(orderData) {
+function handleOrderPlaced(orderData) {
   cart.value = []
   appliedPromo.value = ''
   promoError.value = ''
   showToast(`Замовлення №${orderData.orderNumber} оформлено`)
-
-  try {
-    await fetch(`${API_BASE_URL}/orders.php`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify(orderData)
-    })
-  } catch (e) {}
 }
 
 async function addProductReview({ productId, author, rating, text }) {
@@ -603,7 +595,7 @@ async function addProductReview({ productId, author, rating, text }) {
   if (!target) return
 
   try {
-    const response = await fetch(`${API_BASE_URL}/reviews.php`, {
+    const response = await fetch(`${API_BASE_URL}/reviews`, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -628,6 +620,7 @@ async function addProductReview({ productId, author, rating, text }) {
 
     showToast('Дякуємо! Ваш відгук збережено в базі даних')
   } catch (err) {
+    console.error(err)
     showToast('Не вдалося зберегти відгук на сервері', 'error')
   }
 }
@@ -973,6 +966,8 @@ function showToast(message, type = 'success') {
       :items="cart"
       :final-total="finalTotal"
       :discount-amount="discountAmount"
+      :applied-promo="appliedPromo"
+      :api-base-url="API_BASE_URL"
       @close="isCheckoutOpen = false"
       @order-submitted="handleOrderPlaced"
     />

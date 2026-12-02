@@ -1,0 +1,19 @@
+{
+  "name": "megatrend/catalog-api",
+  "description": "PHP + SQLite REST API for MegaTrend catalog",
+  "type": "project",
+  "require": {
+    "php": ">=8.2",
+    "ext-pdo": "*"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  },
+  "scripts": {
+    "db": "php bin/init-db.php",
+    "serve": "php -S 127.0.0.1:8000 -t public",
+    "test": "php tests/smoke.php"
+  }
+}
